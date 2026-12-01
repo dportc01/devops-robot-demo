@@ -25,3 +25,9 @@ CI es aquella parte que se encarga de automatizar la comprobación del código q
 ### ¿Es suficiente superar cuatro pruebas para desplegar software en un robot físico? Justifica tu respuesta.
 
 Depende del robot y software, pero no considero que cuatro puebas seán suficientas, es necesario tener pruebas para los errores lógicos del código, pruebas relacionadas con la entrada de los usuarios, pruebas de entorno específicas, pruebas del sistema completo o de integración de partes. Todas estas comprobaciones suelen llevar mucho más que cuatro pruebas.
+
+## Pregunta final
+
+### ¿Qué controles añadirías antes de autorizar un despliegue real en un robot móvil?
+
+Lás pruebas mencionadas anteriormente, además añadiria la necesidad de una aprovación humana para segurar que antes del despliegue se puedan realizar comprobaciones manuales o se puedan hacer pruebas no automatizables como son casos de prueba real supervisados.
